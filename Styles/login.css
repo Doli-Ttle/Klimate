@@ -1,0 +1,36 @@
+.login-container .form{
+    /* outline: auto; */
+    margin-top: 40px;
+}
+.login-container .form .button{
+    margin-top: 10px;
+    padding: 0;
+    justify-content: center;
+    /* outline: auto; */
+}
+.login-container .form a{
+    /* outline: auto; */
+    display: block;
+    text-align: right;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 15px 30px;
+    font-style: italic;
+    color: var(--color2);
+}
+.login-container .form .button .btn{
+    text-decoration: none;
+    background: var(--color2);
+    padding: 15px 25px;
+    width: 350px;
+}
+.login .login-container .back{
+    margin-top: 10px;
+}
+.login .login-container .back-split{
+    /* outline: auto; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+}
