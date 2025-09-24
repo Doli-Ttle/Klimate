@@ -396,15 +396,19 @@ body {
     padding: 50px;
     /* outline: auto; */
 }
-.task .support2 .white-container i{
-    font-size: 60px;
+.task .support2 .white-container span{
+    font-size: 40px;
     color: var(--black);
     padding-right: 20px;
+    color: var(--color2);
 }
 .task .support2 .white-container .p{
     font-size: 20px;
     font-weight: 600;
     padding-bottom: 3%;
+    /* outline: auto; */
+    display: flex;
+    align-items: center;
 }
 .task .support2 .white-container .s-btn {
     /* outline: auto; */
